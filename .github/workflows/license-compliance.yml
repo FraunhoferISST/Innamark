@@ -22,7 +22,7 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
 
-      - uses: FraunhoferISST/.github/.github/actions/license-and-copyright-compliance@ci/license-and-copyright-compliance-action
+      - uses: FraunhoferISST/.github/.github/actions/license-and-copyright-compliance@main
         with:
           check-copyright-years: 'true'
           base-sha: ${{ github.event.pull_request.base.sha }}

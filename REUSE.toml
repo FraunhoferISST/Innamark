@@ -8,19 +8,16 @@ version = 1
 
 [[annotations]]
 path = [
-  ".idea/.name",
+  "**/.idea/.name",
+  "**/.gettext.json",
+  "**/package.json",
+  "**/yarn.lock",
   "docs/static/img/branding/**",
-  "webinterface/src/jsMain/resources/modules/img**",
   "docs/static/img/webinterface-demo.gif",
-  "watermarker/src/jvmTest/resources/**",
-  "samples/*.zip",
   "samples/*.txt",
-  "samples/js_modules/package.json",
-  "docs/package.json",
-  "webinterface/.gettext.json",
-  "docs/yarn.lock",
-  "watermarker/kotlin-js-store/yarn.lock",
-  "webinterface/.kotlin-js-store/yarn.lock",
+  "samples/*.zip",
+  "watermarker/src/jvmTest/resources/**",
+  "webinterface/src/jsMain/resources/modules/img**",
 ]
 SPDX-FileCopyrightText = "2026 Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e. V."
 SPDX-License-Identifier = "LicenseRef-Fraunhofer-Gesellschaft"
