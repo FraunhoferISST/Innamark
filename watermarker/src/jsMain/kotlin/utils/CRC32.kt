@@ -1,10 +1,10 @@
 /*
  * SPDX-FileCopyrightText: 2024-2026 Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e. V.
- *
  * SPDX-License-Identifier: LicenseRef-Fraunhofer-Gesellschaft
  *
- * This code is based on the C implementation of the RFC 1952 standard:
- * https://datatracker.ietf.org/doc/html/rfc1952#section-8
+ * This work is licensed under the Fraunhofer License, based on the MIT License. See the LICENSE file for the full license text.
+ *
+ * This code is based on the C implementation of the RFC 1952 standard: https://datatracker.ietf.org/doc/html/rfc1952#section-8
  */
 
 package de.fraunhofer.isst.innamark.watermarker.utils
