@@ -13,12 +13,6 @@ path = [
   "**/.gettext.json",
   "**/package.json",
   "**/yarn.lock",
-  "docs/static/img/branding/**",
-  "docs/static/img/webinterface-demo.gif",
-  "samples/*.txt",
-  "samples/*.zip",
-  "watermarker/src/jvmTest/resources/**",
-  "webinterface/src/jsMain/resources/modules/img**",
 ]
 SPDX-FileCopyrightText = "Copyright (C) Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e. V."
 SPDX-License-Identifier = "LicenseRef-Fraunhofer-Gesellschaft"
