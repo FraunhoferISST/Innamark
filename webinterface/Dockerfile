@@ -1,9 +1,7 @@
-#
 # SPDX-FileCopyrightText: Copyright (c) 2023-2026 Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e. V.
 # SPDX-License-Identifier: LicenseRef-Fraunhofer-Gesellschaft
 #
 # This work is licensed under the Fraunhofer License, based on the MIT License. See the LICENSE file for the full license text.
-#
 
 # Build webinterface
 FROM eclipse-temurin:21.0.6_7-jdk AS build
