@@ -1,9 +1,7 @@
+# SPDX-FileCopyrightText: Copyright (c) 2024-2026 Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e. V.
+# SPDX-License-Identifier: LicenseRef-Fraunhofer-Gesellschaft
 #
-# Copyright (c) 2024-2026 Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V.
-#
-# This work is licensed under the Fraunhofer License (on the basis of the MIT license)
-# that can be found in the LICENSE file.
-#
+# This work is licensed under the Fraunhofer License, based on the MIT License. See the LICENSE file for the full license text.
 
 # Created by https://www.toptal.com/developers/gitignore/api/git,java,maven,gradle,kotlin
 # Edit at https://www.toptal.com/developers/gitignore?templates=git,java,maven,gradle,kotlin
@@ -122,3 +120,5 @@ ort-results/
 !/.idea/.name
 !/.idea/vcs.xml
 !/.idea/codeStyles/
+!/.idea/copyright/
+!/.idea/copyright/**
