@@ -1,0 +1,32 @@
+# SPDX-FileCopyrightText: Copyright (c) 2026 Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e. V.
+# SPDX-License-Identifier: LicenseRef-Fraunhofer-Gesellschaft
+#
+# This work is licensed under the Fraunhofer License, based on the MIT License. See the LICENSE file for the full license text.
+
+# This file was developed with AI assistance.
+
+name: License Compliance (REUSE + Copyright Year)
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  license-compliance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+
+      - uses: FraunhoferISST/.github/.github/actions/license-and-copyright-compliance@main
+        with:
+          check-copyright-years: 'true'
+          base-sha: ${{ github.event.pull_request.base.sha }}
+          check-license-text: 'true'
+          license-file: LICENSE
+          reference-license-file: LICENSES/LicenseRef-Fraunhofer-Gesellschaft.txt

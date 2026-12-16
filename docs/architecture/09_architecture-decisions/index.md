@@ -5,10 +5,10 @@ description: Collection of Architecture Decision Records (ADRs)
 ---
 
 <!--
- Copyright (c) 2026 Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V.
+SPDX-FileCopyrightText: Copyright (c) 2026 Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e. V.
+SPDX-License-Identifier: LicenseRef-Fraunhofer-Gesellschaft
 
- This work is licensed under the Fraunhofer License (on the basis of the MIT license)
- that can be found in the LICENSE file.
+This work is licensed under the Fraunhofer License, based on the MIT License. See the LICENSE file for the full license text.
 -->
 
 # Architecture Decisions
