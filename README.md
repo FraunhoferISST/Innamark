@@ -162,13 +162,13 @@ To cite the journal article in LaTeX/BibTeX/BibLaTeX:
 
 - [Malte Hellmeier](https://github.com/mhellmeier) (Fraunhofer ISST)
 - [Haydar Qarawlus](https://github.com/hqarawlus) (Fraunhofer ISST)
+- [David Gemen](https://github.com/gemdav) (Fraunhofer ISST)
 - [Joris Schiphorst](https://github.com/Schiphorst-ISST) (Fraunhofer ISST)
 - [Ernst-Christoph Schrewe](https://github.com/eschrewe) (Fraunhofer ISST)
 
 ### Alumni Members
 
 - [Hendrik Norkowski](https://github.com/hnorkowski)
-- [David Gemen](https://github.com/gemdav)
 
 ### Funding
 The initial project version was created within the scope of
