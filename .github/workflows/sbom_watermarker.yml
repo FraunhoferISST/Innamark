@@ -30,7 +30,7 @@ jobs:
     name: License Gate & CycloneDX SBOM
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
 
@@ -38,7 +38,7 @@ jobs:
       # fail-on: violations fails the build on copyleft licenses
       - name: Run ORT
         id: ort
-        uses: oss-review-toolkit/ort-ci-github-action@v1
+        uses: oss-review-toolkit/ort-ci-github-action@086d928d24ef1653dc0777296b312fda5faaaf52 # v1.2.0
         with:
           project-path: ${{ github.workspace }}/watermarker
           allow-dynamic-versions: 'true'
@@ -52,7 +52,7 @@ jobs:
       # Publish the ORT-generated bom.cyclonedx.json for review
       - name: Upload CycloneDX SBOM artifact
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: watermarker-sbom-cyclonedx
           path: ${{ steps.ort.outputs.results-sbom-cyclonedx-json-path }}
