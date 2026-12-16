@@ -9,7 +9,7 @@ import org.gradle.api.tasks.testing.logging.TestExceptionFormat
 plugins {
     kotlin("multiplatform") version "2.4.21"
     id("maven-publish")
-    id("org.jetbrains.dokka") version "2.2.0"
+    id("org.jetbrains.dokka") version "2.3.1"
     id("org.jlleitschuh.gradle.ktlint") version "15.0.1"
     id("org.jetbrains.kotlinx.kover") version "0.9.11"
 }
