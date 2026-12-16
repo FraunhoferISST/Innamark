@@ -30,7 +30,7 @@ are working with local deployment, so you will have to add `mavenLocal()` as rep
 publish the library to mavenLocal (see [Installation](../installation)).*
 ```kt title="build.gradle.kts" showLineNumbers
 plugins {
-    id("org.jetbrains.kotlin.jvm") version "2.0.0"
+    id("org.jetbrains.kotlin.jvm") version "2.4.21"
     application
 }
 
