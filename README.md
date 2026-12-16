@@ -160,15 +160,15 @@ To cite the journal article in LaTeX/BibTeX/BibLaTeX:
 
 ### Active Members
 
-- [Malte Hellmeier](https://github.com/mhellmeier) (Fraunhofer ISST)
 - [Haydar Qarawlus](https://github.com/hqarawlus) (Fraunhofer ISST)
 - [David Gemen](https://github.com/gemdav) (Fraunhofer ISST)
 - [Joris Schiphorst](https://github.com/Schiphorst-ISST) (Fraunhofer ISST)
-- [Ernst-Christoph Schrewe](https://github.com/eschrewe) (Fraunhofer ISST)
 
 ### Alumni Members
 
+- [Malte Hellmeier](https://github.com/mhellmeier)
 - [Hendrik Norkowski](https://github.com/hnorkowski)
+- [Ernst-Christoph Schrewe](https://github.com/eschrewe) (Fraunhofer ISST)
 
 ### Funding
 The initial project version was created within the scope of
