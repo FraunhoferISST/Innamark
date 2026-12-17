@@ -25,14 +25,14 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
 
       # Build the SBOM only (no license gate); enforcement lives in sbom_watermarker.yml
       - name: Run ORT
         id: ort
-        uses: oss-review-toolkit/ort-ci-github-action@v1
+        uses: oss-review-toolkit/ort-ci-github-action@086d928d24ef1653dc0777296b312fda5faaaf52 # v1.2.0
         with:
           project-path: ${{ github.workspace }}/watermarker
           allow-dynamic-versions: 'true'
@@ -43,6 +43,6 @@ jobs:
 
       # Attach the ORT-generated bom.cyclonedx.json to the published release
       - name: Attach SBOM to GitHub Release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5 # v3.0.6
         with:
           files: ${{ steps.ort.outputs.results-sbom-cyclonedx-json-path }}
