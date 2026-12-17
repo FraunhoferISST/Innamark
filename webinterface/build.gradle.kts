@@ -9,7 +9,7 @@ import org.jetbrains.kotlin.gradle.targets.js.webpack.KotlinWebpackConfig
 
 
 plugins {
-    kotlin("plugin.serialization") version "2.4.21"
+    kotlin("plugin.serialization") version "2.5.0"
     kotlin("multiplatform") version "2.4.21"
     id("io.kvision") version "9.1.1"
     id("org.jlleitschuh.gradle.ktlint") version "15.0.1"
